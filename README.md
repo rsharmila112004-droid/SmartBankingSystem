@@ -74,7 +74,7 @@ Git & GitHub
 
 Console-based UI👩‍💻 Author
 
-Priyanka B
+Sharmila R
 Java Developer | Student
 
 ⭐ Acknowledgement
